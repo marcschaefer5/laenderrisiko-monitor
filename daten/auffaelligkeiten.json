@@ -1,5 +1,11 @@
 [
  {
+  "datum": "2026-12-11",
+  "code": "NI",
+  "land": "Nigeria",
+  "z": 3.52
+ },
+ {
   "datum": "2026-11-25",
   "code": "MX",
   "land": "Mexiko",
