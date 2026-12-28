@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27",
+ "stand": "2026-12-28",
  "fenster_tage": 365,
  "groessen": {
   "gewalt": "Anteil Gewaltereignisse (CAMEO 18–20)",
@@ -24,11 +24,11 @@
     "markt": 64.3
    },
    "roh": {
-    "gewalt": 0.149,
+    "gewalt": 0.1491,
     "zwang": 0.0527,
-    "tonlage": 3.9666,
-    "waehrung": 0.1016,
-    "markt": 0.1888
+    "tonlage": 3.9671,
+    "waehrung": 0.1018,
+    "markt": 0.1891
    },
    "von": 18
   },
@@ -47,10 +47,10 @@
     "markt": 14.3
    },
    "roh": {
-    "gewalt": 0.1452,
+    "gewalt": 0.1451,
     "zwang": 0.0426,
-    "tonlage": 3.5007,
-    "waehrung": 0.1918,
+    "tonlage": 3.5038,
+    "waehrung": 0.1917,
     "markt": 0.1058
    },
    "von": 18
@@ -69,9 +69,9 @@
     "waehrung": 40.0
    },
    "roh": {
-    "gewalt": 0.176,
-    "zwang": 0.0237,
-    "tonlage": 3.4694,
+    "gewalt": 0.1767,
+    "zwang": 0.0238,
+    "tonlage": 3.4816,
     "waehrung": 0.0592,
     "markt": null
    },
@@ -91,9 +91,9 @@
     "waehrung": 20.0
    },
    "roh": {
-    "gewalt": 0.0646,
+    "gewalt": 0.0643,
     "zwang": 0.0419,
-    "tonlage": 1.2865,
+    "tonlage": 1.2823,
     "waehrung": 0.0464,
     "markt": null
    },
@@ -113,9 +113,9 @@
     "waehrung": 93.3
    },
    "roh": {
-    "gewalt": 0.0982,
+    "gewalt": 0.0983,
     "zwang": 0.0481,
-    "tonlage": 2.6105,
+    "tonlage": 2.6143,
     "waehrung": 0.1468,
     "markt": null
    },
@@ -136,11 +136,11 @@
     "markt": 100.0
    },
    "roh": {
-    "gewalt": 0.0381,
-    "zwang": 0.0358,
-    "tonlage": 1.0399,
+    "gewalt": 0.038,
+    "zwang": 0.0357,
+    "tonlage": 1.0197,
     "waehrung": 0.0447,
-    "markt": 0.3147
+    "markt": 0.3167
    },
    "von": 18
   },
@@ -159,11 +159,11 @@
     "markt": 85.7
    },
    "roh": {
-    "gewalt": 0.0512,
-    "zwang": 0.052,
-    "tonlage": 1.6621,
+    "gewalt": 0.0508,
+    "zwang": 0.0519,
+    "tonlage": 1.65,
     "waehrung": 0.0152,
-    "markt": 0.2427
+    "markt": 0.2429
    },
    "von": 18
   },
@@ -182,10 +182,10 @@
     "markt": 78.6
    },
    "roh": {
-    "gewalt": 0.049,
-    "zwang": 0.0655,
-    "tonlage": 1.4715,
-    "waehrung": 0.1374,
+    "gewalt": 0.0491,
+    "zwang": 0.0653,
+    "tonlage": 1.4677,
+    "waehrung": 0.1376,
     "markt": 0.2255
    },
    "von": 18
@@ -205,11 +205,11 @@
     "markt": 71.4
    },
    "roh": {
-    "gewalt": 0.0859,
-    "zwang": 0.0604,
-    "tonlage": 2.8131,
+    "gewalt": 0.0857,
+    "zwang": 0.0601,
+    "tonlage": 2.8211,
     "waehrung": 0.118,
-    "markt": 0.1959
+    "markt": 0.196
    },
    "von": 18
   },
@@ -228,11 +228,11 @@
     "markt": 21.4
    },
    "roh": {
-    "gewalt": 0.0745,
-    "zwang": 0.0639,
-    "tonlage": 1.8962,
+    "gewalt": 0.0744,
+    "zwang": 0.0638,
+    "tonlage": 1.8953,
     "waehrung": 0.0722,
-    "markt": 0.1425
+    "markt": 0.1429
    },
    "von": 18
   },
@@ -252,9 +252,9 @@
    },
    "roh": {
     "gewalt": 0.0961,
-    "zwang": 0.083,
-    "tonlage": 2.49,
-    "waehrung": 0.0903,
+    "zwang": 0.0827,
+    "tonlage": 2.4954,
+    "waehrung": 0.0905,
     "markt": 0.1632
    },
    "von": 18
@@ -273,10 +273,10 @@
     "waehrung": 73.3
    },
    "roh": {
-    "gewalt": 0.0542,
+    "gewalt": 0.054,
     "zwang": 0.0439,
-    "tonlage": 1.2404,
-    "waehrung": 0.114,
+    "tonlage": 1.2408,
+    "waehrung": 0.1142,
     "markt": null
    },
    "von": 18
@@ -296,11 +296,11 @@
     "markt": 7.1
    },
    "roh": {
-    "gewalt": 0.0363,
-    "zwang": 0.0579,
-    "tonlage": 0.7846,
+    "gewalt": 0.0364,
+    "zwang": 0.0578,
+    "tonlage": 0.7735,
     "waehrung": 0.0496,
-    "markt": 0.0974
+    "markt": 0.0975
    },
    "von": 18
   },
@@ -319,11 +319,11 @@
     "markt": 92.9
    },
    "roh": {
-    "gewalt": 0.0521,
-    "zwang": 0.0531,
-    "tonlage": 0.6776,
+    "gewalt": 0.0524,
+    "zwang": 0.0532,
+    "tonlage": 0.6783,
     "waehrung": 0.0957,
-    "markt": 0.2779
+    "markt": 0.2774
    },
    "von": 18
   },
@@ -341,9 +341,9 @@
     "markt": 35.7
    },
    "roh": {
-    "gewalt": 0.0843,
+    "gewalt": 0.0842,
     "zwang": 0.0628,
-    "tonlage": 2.1852,
+    "tonlage": 2.1884,
     "waehrung": null,
     "markt": 0.1442
    },
@@ -364,11 +364,11 @@
     "markt": 42.9
    },
    "roh": {
-    "gewalt": 0.0644,
-    "zwang": 0.0504,
-    "tonlage": 1.7569,
+    "gewalt": 0.0643,
+    "zwang": 0.0505,
+    "tonlage": 1.7611,
     "waehrung": 0.0528,
-    "markt": 0.1629
+    "markt": 0.1631
    },
    "von": 18
   },
@@ -388,9 +388,9 @@
    "roh": {
     "gewalt": 0.0664,
     "zwang": 0.0508,
-    "tonlage": 1.767,
+    "tonlage": 1.7758,
     "waehrung": null,
-    "markt": 0.1696
+    "markt": 0.1697
    },
    "von": 18
   },
@@ -408,9 +408,9 @@
     "markt": 28.6
    },
    "roh": {
-    "gewalt": 0.104,
-    "zwang": 0.0221,
-    "tonlage": 1.3196,
+    "gewalt": 0.1046,
+    "zwang": 0.022,
+    "tonlage": 1.3162,
     "waehrung": null,
     "markt": 0.1435
    },
